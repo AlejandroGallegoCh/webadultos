@@ -1,0 +1,5 @@
+- [ ] Scaffold fullstack React/Node/SQLite app
+- [ ] Implementar vistas y diseño intuitivo
+- [ ] Configurar backend y base de datos
+- [ ] Conectar frontend y backend
+- [ ] Proveer instrucciones de prueba y uso
